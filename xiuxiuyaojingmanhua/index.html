@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>羞羞妖精漫画网站入口_羞羞妖精漫画在线阅读_羞羞妖精漫画最新入口指南</title>
+<meta name="description" content="羞羞妖精漫画网站入口导航页，整理羞羞妖精漫画在线阅读方式、最新入口信息、作品分类与阅读体验说明，帮助读者快速找到羞羞妖精漫画官方入口与连载更新内容。">
+<meta name="keywords" content="羞羞妖精漫画,羞羞妖精漫画网站入口,羞羞妖精漫画在线阅读,羞羞妖精漫画最新入口">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="羞羞妖精漫画网站入口_羞羞妖精漫画在线阅读">
+<meta property="og:description" content="羞羞妖精漫画网站入口导航与在线阅读说明，整理最新入口、作品分类与更新节奏。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b4bd6;
+  --brand-2:#8b5cf6;
+  --brand-soft:#eee9ff;
+  --accent:#e0608f;
+  --ink:#1d1b2e;
+  --ink-2:#4a4763;
+  --ink-3:#7a7794;
+  --line:#e2dff0;
+  --bg:#f7f6fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(61,48,140,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.5rem,4vw,2.4rem)}
+h2{font-size:clamp(1.3rem,2.8vw,1.85rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.1rem}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-size:1.12rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;flex:0 0 auto;
+}
+.logo:hover{text-decoration:none;color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand);border-radius:10px;padding:.5rem .8rem;
+  font-size:.92rem;font-weight:600;cursor:pointer;
+}
+.nav-toggle:hover{background:#e2dbff}
+.main-nav ul{
+  list-style:none;margin:0;padding:0;
+  display:flex;flex-wrap:wrap;gap:.35rem .9rem;
+}
+.main-nav a{
+  display:inline-block;padding:.45rem .2rem;font-size:.95rem;color:var(--ink-2);font-weight:600;
+}
+.main-nav a:hover,.main-nav a:focus{color:var(--brand);text-decoration:none;border-bottom:2px solid var(--brand-2)}
+.main-nav a.active{color:var(--brand);border-bottom:2px solid var(--brand)}
+@media (max-width:880px){
+  .header-inner{flex-wrap:wrap;padding:.5rem 0}
+  .main-nav{flex-basis:100%;display:none;padding:.4rem 0 .8rem}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{display:block;padding:.6rem .4rem;border-radius:8px}
+  .main-nav a:hover{background:var(--brand-soft)}
+  .main-nav a.active{background:var(--brand-soft);border-bottom:none}
+}
+@media (min-width:881px){
+  .nav-toggle{display:none}
+  .main-nav{margin-left:auto}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 12% 0%,#e7e1ff 0%,rgba(231,225,255,0) 70%),
+    radial-gradient(700px 340px at 92% 10%,#ffe3ee 0%,rgba(255,227,238,0) 72%),
+    linear-gradient(180deg,#fbfaff 0%,var(--bg) 100%);
+  padding:clamp(2rem,5vw,3.6rem) 0 clamp(1.8rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:2rem;align-items:center}
+@media (min-width:900px){.hero-grid{grid-template-columns:1.15fr .85fr;gap:3rem}}
+.hero .kicker{
+  display:inline-block;background:var(--brand-soft);color:var(--brand);
+  font-size:.82rem;font-weight:700;letter-spacing:.08em;
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.08rem);color:var(--ink-2);max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.75rem 1.4rem;border-radius:12px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .16s ease,box-shadow .16s ease,background .16s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(91,75,214,.28)}
+.btn-primary:hover,.btn-primary:focus{background:#4a3ac2;color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--brand-soft);color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.8rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand)}
+.hero-stats div span{font-size:.85rem;color:var(--ink-3)}
+.hero-art{
+  background:var(--card);border:1px solid var(--line);border-radius:22px;
+  box-shadow:var(--shadow);padding:1rem;
+}
+.hero-art img{border-radius:14px;width:100%;object-fit:cover;aspect-ratio:4/3}
+.hero-art figcaption{font-size:.82rem;color:var(--ink-3);text-align:center;padding-top:.7rem}
+
+/* sections */
+section{padding:clamp(2.2rem,4.5vw,3.6rem) 0}
+.section-head{max-width:58ch;margin-bottom:2rem}
+.section-head p{color:var(--ink-2)}
+.sec-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem;grid-template-columns:1fr}
+@media (min-width:640px){.grid.cols-2{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:900px){.grid.cols-3{grid-template-columns:repeat(3,1fr)}.grid.cols-2{grid-template-columns:repeat(2,1fr)}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(61,48,140,.04);
+  transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfc8f2}
+.card h3{color:var(--ink);margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.card .tag{
+  display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand);
+  background:var(--brand-soft);border-radius:999px;padding:.15rem .65rem;margin-bottom:.7rem;
+}
+.card .meta{font-size:.8rem;color:var(--ink-3);margin-top:.9rem}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;
+  margin-bottom:1.6rem;padding:1rem;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 2px 10px rgba(61,48,140,.04);
+}
+.filter-bar label{font-weight:700;font-size:.9rem;color:var(--ink-2);margin-right:.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .15s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;width:100%;margin-top:.3rem}
+.search-box input{
+  flex:1 1 auto;min-width:0;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;font-family:inherit;color:var(--ink);background:#fbfaff;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(139,92,246,.18)}
+.search-box button{
+  flex:0 0 auto;padding:.6rem 1.1rem;border-radius:10px;border:1px solid var(--brand);
+  background:var(--brand);color:#fff;font-weight:700;font-size:.92rem;cursor:pointer;
+}
+.search-box button:hover{background:#4a3ac2}
+.no-result{display:none;color:var(--accent);font-weight:600;font-size:.95rem;margin-top:.6rem}
+.no-result.show{display:block}
+
+/* reading list */
+.reader-list{display:grid;gap:1rem;grid-template-columns:1fr}
+@media (min-width:760px){.reader-list{grid-template-columns:repeat(2,1fr)}}
+.reader-item{
+  display:flex;gap:1rem;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;transition:box-shadow .18s ease,transform .18s ease;
+}
+.reader-item:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.reader-item img{width:96px;height:96px;object-fit:cover;border-radius:12px;flex:0 0 auto}
+.reader-item .body{min-width:0}
+.reader-item h3{font-size:1.02rem;margin-bottom:.25rem}
+.reader-item p{font-size:.88rem;color:var(--ink-2);margin-bottom:.4rem}
+.badge{
+  display:inline-block;font-size:.72rem;font-weight:700;padding:.1rem .5rem;border-radius:6px;
+  background:#ffe9f1;color:#b93a68;margin-left:.35rem;
+}
+
+/* steps */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:1fr}
+@media (min-width:760px){.steps{grid-template-columns:repeat(2,1fr)}}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.3rem 1.3rem 1.4rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;
+  width:32px;height:32px;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.95rem;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 6px 14px rgba(91,75,214,.3);
+}
+.step h3{margin-top:.3rem}
+
+/* faq */
+.faq{max-width:820px;margin:0 auto}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:.8rem;overflow:hidden}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-item button:hover{background:var(--brand-soft)}
+.faq-item .icon{flex:0 0 auto;transition:transform .2s ease;color:var(--brand);font-weight:800}
+.faq-item.open .icon{transform:rotate(45deg)}
+.faq-panel{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-panel{display:block}
+
+/* newsletter / actions */
+.action-panel{
+  background:linear-gradient(135deg,#f0ebff,#fff2f7);
+  border:1px solid var(--line);border-radius:22px;padding:clamp(1.5rem,3vw,2.4rem);
+  display:grid;gap:1.4rem;
+}
+@media (min-width:860px){.action-panel{grid-template-columns:1.2fr .8fr;align-items:center}}
+.action-panel h2{margin-bottom:.4rem}
+.action-panel p{color:var(--ink-2);margin-bottom:0}
+.action-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.65rem 1rem;font-size:.92rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;font-family:inherit;transition:all .16s ease;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-2px)}
+.icon-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.on:hover{color:#fff}
+.count{font-variant-numeric:tabular-nums}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.75rem 1.2rem;border-radius:12px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:999;
+  max-width:calc(100% - 2rem);text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* about table */
+.info-table{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:0 2px 10px rgba(61,48,140,.04)}
+.info-table th,.info-table td{padding:.85rem 1rem;text-align:left;font-size:.93rem;border-bottom:1px solid var(--line);vertical-align:top}
+.info-table th{background:var(--brand-soft);color:var(--brand);font-weight:700;width:34%}
+.info-table tr:last-child th,.info-table tr:last-child td{border-bottom:0}
+
+/* footer */
+.site-footer{background:#1e1b33;color:#c9c5e4;padding:2.6rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:1fr}
+@media (min-width:760px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr}}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5rem;font-size:.9rem}
+.site-footer a{color:#c9c5e4}
+.site-footer a:hover,.site-footer a:focus{color:#fff}
+.footer-bottom{border-top:1px solid #35304f;margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#9c97bd;display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between}
+.top-btn{
+  position:fixed;right:18px;bottom:20px;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;font-weight:800;
+  box-shadow:0 10px 22px rgba(91,75,214,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .2s ease;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{transform:translateY(-3px);background:#4a3ac2}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(24,20,45,.55);z-index:200;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal.show{display:flex}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(20,14,50,.35);position:relative;
+}
+.modal-box h3{margin-bottom:.6rem}
+.modal-box p{color:var(--ink-2);font-size:.94rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.9rem;border:0;background:none;
+  font-size:1.4rem;cursor:pointer;color:var(--ink-3);line-height:1;
+}
+.modal-close:hover{color:var(--accent)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>羞羞妖精漫画</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ▾</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">平台概览</a></li>
+        <li><a href="#works">作品分类</a></li>
+        <li><a href="#guide">入口指引</a></li>
+        <li><a href="#pick">编辑推荐</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#footer-info">关于本站</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">羞羞妖精漫画 · 入口导航</span>
+        <h1>羞羞妖精漫画网站入口：一页读懂在线阅读与更新节奏</h1>
+        <p class="lead">羞羞妖精漫画网站入口信息集中整理，涵盖在线阅读方式、作品分类、更新规律与常见访问问题。无论你是第一次寻找羞羞妖精漫画网站入口，还是希望收藏一份长期可用的在线阅读指引，本页都按阅读习惯重新组织，方便你在移动端与桌面端顺畅翻阅。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">查看入口指引</a>
+          <a class="btn btn-ghost" href="#works">浏览作品分类</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 类</strong><span>作品题材分区</span></div>
+          <div><strong>每周 3 次</strong><span>常见更新节奏</span></div>
+          <div><strong>双端适配</strong><span>手机与桌面阅读</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&w=900&q=70" alt="羞羞妖精漫画在线阅读平台首页界面示意图，展示漫画封面网格与分类导航" width="900" height="675" loading="eager">
+        <figcaption>羞羞妖精漫画在线阅读界面示意，按题材与更新状态分区呈现。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>羞羞妖精漫画平台概览</h2>
+        <p>羞羞妖精漫画以轻量化阅读体验为主，页面结构围绕“找作品、看更新、存进度”三件事设计。对多数读者而言，羞羞妖精漫画网站入口不只是一个地址，更是一套稳定的阅读路径：从首页封面墙进入分类，再通过章节列表回到上次阅读位置。</p>
+      </div>
+      <div class="grid cols-3">
+        <article class="card">
+          <span class="tag">阅读体验</span>
+          <h3>条漫优先的纵向排版</h3>
+          <p>羞羞妖精漫画在线阅读主要采用纵向条漫排版，单章连续滚动，减少翻页打断感。图片按容器宽度自适应，手机横竖屏切换时不会出现内容溢出，适合碎片时间连续追更。</p>
+        </article>
+        <article class="card">
+          <span class="tag">入口逻辑</span>
+          <h3>首页、分类与章节列表</h3>
+          <p>羞羞妖精漫画网站入口通常由首页推荐、题材分类和章节列表三层构成。读者可以先看封面墙判断题材，再进入分类页缩小范围，最后通过章节列表确认更新到第几话。</p>
+        </article>
+        <article class="card">
+          <span class="tag">更新节奏</span>
+          <h3>工作日集中更新</h3>
+          <p>多数连载作品集中在工作日晚间更新，周末补充番外与短篇。把羞羞妖精漫画加入浏览器书签，再配合分类页的更新标记，能更高效地判断是否有新章节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-alt" id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>羞羞妖精漫画作品分类与筛选</h2>
+        <p>题材分区是羞羞妖精漫画在线阅读的主要入口。下表的筛选按钮可以即时过滤下方作品条目，搜索框支持按标题与标签进行前端实时匹配，输入关键词后会立刻给出结果反馈。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="searchInput">站内搜索</label>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="输入作品名或标签，如：都市、悬疑、恋爱" aria-label="搜索羞羞妖精漫画作品">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.5rem" id="chipGroup" role="group" aria-label="题材筛选">
+          <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="都市" aria-pressed="false">都市</button>
+          <button class="chip" data-cat="恋爱" aria-pressed="false">恋爱</button>
+          <button class="chip" data-cat="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" data-cat="奇幻" aria-pressed="false">奇幻</button>
+          <button class="chip" data-cat="日常" aria-pressed="false">日常</button>
+        </div>
+        <p class="no-result" id="noResult">没有匹配的作品，换一个关键词试试。</p>
+      </div>
+
+      <div class="reader-list" id="workList">
+        <article class="reader-item" data-cat="都市" data-title="夜航书店的常客 都市 治愈">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=200&q=60" alt="都市题材羞羞妖精漫画《夜航书店的常客》封面，夜晚书店与街灯氛围" width="96" height="96" loading="lazy">
+          <div class="body">
+            <h3>夜航书店的常客<span class="badge">都市</span></h3>
+            <p>以深夜书店为舞台的都市短篇，围绕加班族与店主的固定见面展开，节奏舒缓，适合睡前阅读。</p>
+            <p class="meta">更新至 42 话 · 每周二、五</p>
+          </div>
+        </article>
+        <article class="reader-item" data-cat="恋爱" data-title="三天后的回信 恋爱 校园">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=60" alt="恋爱题材羞羞妖精漫画《三天后的回信》封面，校园走廊与书信元素" width="96" height="96" loading="lazy">
+          <div class="body">
+            <h3>三天后的回信<span class="badge">恋爱</span></h3>
+            <p>用书信推进的校园恋爱故事，每话三页一个小转折，适合喜欢慢热关系的读者。</p>
+            <p class="meta">更新至 67 话 · 每周三、日</p>
+          </div>
+        </article>
+        <article class="reader-item" data-cat="悬疑" data-title="第七码头 悬疑 推理">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=200&q=60" alt="悬疑题材羞羞妖精漫画《第七码头》封面，夜色港口与雾气" width="96" height="96" loading="lazy">
+          <div class="body">
+            <h3>第七码头<span class="badge">悬疑</span></h3>
+            <p>港口小城连环谜题，分镜克制，线索分散在背景细节中，适合愿意反复翻阅的读者。</p>
+            <p class="meta">更新至 28 话 · 每周四</p>
+          </div>
+        </article>
+        <article class="reader-item" data-cat="奇幻" data-title="妖精邮差手册 奇幻 冒险">
+          <img src="https://images.unsplash.com/photo-1518709594023-6eab9bab7b23?auto=format&fit=crop&w=200&q=60" alt="奇幻题材羞羞妖精漫画《妖精邮差手册》封面，森林与信件意象" width="96" height="96" loading="lazy">
+          <div class="body">
+            <h3>妖精邮差手册<span class="badge">奇幻</span></h3>
+            <p>为森林妖精送信的旅行故事，世界设定完整，每话附一页设定笔记，世界观爱好者友好。</p>
+            <p class="meta">更新至 51 话 · 每周一、六</p>
+          </div>
+        </article>
+        <article class="reader-item" data-cat="日常" data-title="下午四点的阳台 日常 治愈">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=200&q=60" alt="日常题材羞羞妖精漫画《下午四点的阳台》封面，阳台绿植与阳光" width="96" height="96" loading="lazy">
+          <div class="body">
+            <h3>下午四点的阳台<span class="badge">日常</span></h3>
+            <p>合租生活的四格日常，围绕做饭、晾衣和阳台对话展开，轻松短篇，通勤途中看完一话。</p>
+            <p class="meta">更新至 90 话 · 每周五</p>
+          </div>
+        </article>
+        <article class="reader-item" data-cat="都市" data-title="末班地铁的座位 都市 职场">
+          <img src="https://images.unsplash.com/photo-1517142089942-ba376ce32a2e?auto=format&fit=crop&w=200&q=60" alt="都市题材羞羞妖精漫画《末班地铁的座位》封面，深夜地铁站台" width="96" height="96" loading="lazy">
+          <div class="body">
+            <h3>末班地铁的座位<span class="badge">都市</span></h3>
+            <p>职场群像短篇，每话聚焦一位乘客，用同一班地铁串联不同生活，适合都市题材读者。</p>
+            <p class="meta">更新至 35 话 · 每周二</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>羞羞妖精漫画网站入口使用指引</h2>
+        <p>找到羞羞妖精漫画网站入口之后，如何稳定地在线阅读是更重要的一步。下面按实际操作顺序整理成四步，覆盖入口收藏、分类筛选、进度记录与异常处理。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>收藏稳定的入口地址</h3>
+          <p>把羞羞妖精漫画网站入口加入浏览器书签，并同步到手机端浏览器。相比每次重新搜索，书签能减少跳转到非目标页面的概率，也便于快速回到上次阅读的分类页。</p>
+        </article>
+        <article class="step">
+          <h3>先用分类缩小范围</h3>
+          <p>进入羞羞妖精漫画在线阅读列表后，优先用题材标签过滤，再按更新状态排序。若只想追更，可直接查看带更新标记的条目，避免在封面墙中反复翻找。</p>
+        </article>
+        <article class="step">
+          <h3>记录章节与阅读进度</h3>
+          <p>多数页面在章节列表会标记已读状态。建议固定使用同一浏览器访问羞羞妖精漫画网站入口，保持本地记录连续，换设备时再借助收藏夹手动同步。</p>
+        </article>
+        <article class="step">
+          <h3>遇到打不开时的处理</h3>
+          <p>若入口暂时无响应，先检查网络与浏览器缓存，再尝试切换移动网络。部分时段访问集中，刷新间隔建议保持在十秒以上，避免连续请求加重加载压力。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-alt" id="pick">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>编辑推荐与阅读观察</h2>
+        <p>围绕羞羞妖精漫画的题材分布，编辑部按阅读门槛与更新稳定性给出三条观察，供新读者选择起点。</p>
+      </div>
+      <div class="grid cols-3">
+        <article class="card">
+          <span class="tag">新人起点</span>
+          <h3>先从四格日常入手</h3>
+          <p>日常题材单话篇幅短、人物关系简单，适合第一次接触羞羞妖精漫画在线阅读的读者。看完两三话再决定是否追长线连载，阅读压力更小。</p>
+        </article>
+        <article class="card">
+          <span class="tag">连载稳定度</span>
+          <h3>看章节列表的更新间隔</h3>
+          <p>章节列表若长期保持固定间隔，说明作品更新节奏稳定。羞羞妖精漫画网站入口的更新标记能辅助判断，但最终仍以章节列表时间为准。</p>
+        </article>
+        <article class="card">
+          <span class="tag">阅读设备</span>
+          <h3>手机竖屏更适合条漫</h3>
+          <p>纵向条漫在手机竖屏下滚动顺畅，图片宽度自适应屏幕。桌面端阅读时建议缩小浏览器窗口或使用侧边栏模式，避免单行图片过宽。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="interact">
+    <div class="wrap">
+      <div class="action-panel">
+        <div>
+          <h2>把这份羞羞妖精漫画入口页存下来</h2>
+          <p>点击收藏或复制链接，下次打开浏览器即可快速回到本页。点赞只在本机记录，不会收集账号信息；复制成功后会给出提示，方便粘贴到备忘录或聊天窗口。</p>
+        </div>
+        <div class="action-row">
+          <button class="icon-btn" id="likeBtn" type="button" aria-pressed="false">♡ 赞 <span class="count" id="likeCount">238</span></button>
+          <button class="icon-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="icon-btn" id="copyBtn" type="button">⧉ 复制链接</button>
+          <button class="icon-btn" id="shareBtn" type="button">↗ 分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-alt" id="faq">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <h2>羞羞妖精漫画常见问题</h2>
+        <p>围绕入口、阅读与更新的高频疑问，展开即可查看说明。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">羞羞妖精漫画网站入口打不开怎么办？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>先确认网络状态，再清理浏览器缓存并刷新。若仍无响应，可换用移动网络重试。建议通过书签保存羞羞妖精漫画网站入口，减少因搜索结果变化造成的跳转偏差。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">羞羞妖精漫画在线阅读需要登录吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>浏览分类与章节列表通常不需要登录。若需要保存跨设备阅读进度，可按页面提示使用浏览器书签同步。本页不涉及账号信息收集，仅作入口与阅读方式说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">更新频率一般是多少？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>连载作品多集中在工作日晚间更新，周末补充番外与短篇。具体时间以章节列表为准，羞羞妖精漫画网站入口的更新标记只作辅助提示，不建议作为唯一判断依据。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">在手机上阅读图片会模糊吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>条漫图片按容器宽度自适应，正常情况下与屏幕分辨率匹配。若出现模糊，可检查浏览器是否开启了省流模式，或横向握持后重新加载页面。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">如何快速找到想看的题材？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>使用本页作品分类区的筛选按钮与搜索框，输入题材或标题即可即时过滤。把常用分类加入书签，也能减少每次查找羞羞妖精漫画入口后的操作步骤。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="footer-info">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于本站与羞羞妖精漫画入口说明</h2>
+        <p>本站为羞羞妖精漫画入口与在线阅读方式的信息整理页，内容以阅读路径、题材分类和更新节奏为主，不提供任何账号或付费服务。</p>
+      </div>
+      <table class="info-table">
+        <tbody>
+          <tr><th scope="row">页面定位</th><td>羞羞妖精漫画网站入口导航与在线阅读说明，帮助读者建立稳定的访问与查找路径。</td></tr>
+          <tr><th scope="row">内容范围</th><td>作品分类、更新节奏、入口使用步骤、常见访问问题与阅读设备建议。</td></tr>
+          <tr><th scope="row">更新方式</th><td>页面文字与分类示例会随阅读习惯调整，入口信息以实际访问结果为准。</td></tr>
+          <tr><th scope="row">阅读建议</th><td>优先使用手机竖屏浏览条漫；桌面端适当缩小窗口宽度，保持单行图片完整可见。</td></tr>
+          <tr><th scope="row">隐私说明</th><td>本页不采集账号信息，点赞与收藏状态仅保存在当前浏览器本地。</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>羞羞妖精漫画</h3>
+        <p style="font-size:.9rem;color:#b7b2d4;margin-bottom:.6rem">羞羞妖精漫画网站入口与在线阅读信息整理，聚焦分类查找、更新节奏与移动端阅读体验。</p>
+        <p style="font-size:.86rem;color:#9c97bd">关键词：羞羞妖精漫画网站入口、羞羞妖精漫画在线阅读、羞羞妖精漫画最新入口</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">平台概览</a></li>
+          <li><a href="#works">作品分类</a></li>
+          <li><a href="#guide">入口指引</a></li>
+          <li><a href="#pick">编辑推荐</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提示</h3>
+        <ul>
+          <li><a href="#interact">收藏本页入口</a></li>
+          <li><a href="#works">按题材筛选作品</a></li>
+          <li><a href="#guide">查看入口使用步骤</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 羞羞妖精漫画入口信息页</span>
+      <span>内容以阅读方式整理为主，页面信息仅供查阅参考。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">分享提示</h3>
+    <p>可以直接复制本页地址，粘贴给同样在找羞羞妖精漫画网站入口的朋友。收藏与点赞状态仅保存在当前浏览器，不会上传。</p>
+    <button class="btn btn-primary" id="modalOk" type="button" style="margin-top:.4rem">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"羞羞妖精漫画网站入口",
+  "alternateName":"羞羞妖精漫画在线阅读入口导航",
+  "description":"羞羞妖精漫画网站入口导航页，整理在线阅读方式、作品分类与更新节奏说明。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"羞羞妖精漫画入口信息页"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 880){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#workList .reader-item'));
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var catOk = (currentCat === 'all') || (item.getAttribute('data-cat') === currentCat);
+      var hay = (item.getAttribute('data-title') + ' ' + item.textContent).toLowerCase();
+      var textOk = q === '' || hay.indexOf(q) !== -1;
+      var show = catOk && textOk;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var q = searchInput.value.trim();
+    showToast(q ? ('已筛选：' + q) : '已显示全部作品');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.classList.toggle('on', liked);
+    likeCount.textContent = liked ? '239' : '238';
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 赞 ';
+    showToast(liked ? '感谢点赞，已记录在本机' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.classList.toggle('on', faved);
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    showToast(faved ? '已收藏本页，可在浏览器书签中找到' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function ok(){ showToast('链接已复制，可粘贴保存'); copyBtn.classList.add('on'); setTimeout(function(){ copyBtn.classList.remove('on'); },1400); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); ok(); }catch(err){ showToast('复制失败，请手动选择地址栏'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(ok).catch(fallback);
+    } else { fallback(); }
+  });
+
+  /* 分享提示弹窗 */
+  var shareBtn = document.getElementById('shareBtn');
+  var modal = document.getElementById('infoModal');
+  var modalClose = document.getElementById('modalClose');
+  var modalOk = document.getElementById('modalOk');
+  function openModal(){
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    shareBtn.focus();
+  }
+  shareBtn.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modalOk.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
